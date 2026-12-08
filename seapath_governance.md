@@ -59,7 +59,7 @@ SEAPATH TSC voting members are:
 - RTE: Bastien Desbos
 - GE Vernova: David Macdonald
 - Savoir-faire Linux: Eloi Bail
-- Schneider: Camille Bloch
+- Schneider Electric: Camille Bloch
 - Welotec: Jan Hille
 
 # Release Process
