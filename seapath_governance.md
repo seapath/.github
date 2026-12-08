@@ -8,7 +8,9 @@ SEAPATH is part of the [LF Energy Foundation](https://www.lfenergy.org/), a proj
 
 ### Technical Charter
 
-The Project's [Technical Charter](https://github.com/lf-energy/foundation/blob/main/project_charters/seapath_charter.pdf) sets forth the responsibilities and procedures for technical contribution to, and oversight of, the SEAPATH Project.
+The Project's [Technical Charter][technical-charter] sets forth the responsibilities and procedures for technical contribution to, and oversight of, the SEAPATH Project.
+
+[technical-charter]: https://github.com/lf-energy/foundation/blob/main/project_charters/seapath_charter.pdf
 
 # Project roles
 
@@ -99,15 +101,15 @@ The preferred way to vote is to create a poll [here](https://lists.lfenergy.org/
 
 ### Decision procedures
 
-| Decision | Process | Approval requirement |
-| --- | --- | --- |
-| Code contributions | Committer review | At least one eligible Committer approval and the other requirements in [Code Review](CONTRIBUTING.md#code-review). |
-| TSC decisions other than the exceptions below, when a vote is required | TSC vote | At a meeting with a quorum, a majority of TSC voting members in attendance; by electronic vote without a meeting, a majority of all TSC voting members. |
-| License exceptions | TSC vote | Two-thirds of the entire TSC. |
-| Charter amendments | TSC vote and LF Projects approval | Two-thirds of the entire TSC and approval by LF Projects. |
-| Adding a Committer | Vote of existing Committers | A majority of existing Committers. |
-| Removing a Committer | Vote of the other existing Committers | A majority of the other existing Committers. |
-| Confirming the current Committer list or changing assignments during a review | Vote of existing Committers | A majority of existing Committers. |
+| Decision | Process | Approval requirement | Source |
+| --- | --- | --- | --- |
+| Code contributions | Committer review | At least one eligible Committer approval and the other Code Review requirements. | [Code Review](CONTRIBUTING.md#code-review) |
+| TSC decisions other than the exceptions below, when a vote is required | TSC vote | At a meeting with a quorum, a majority of TSC voting members in attendance; by electronic vote without a meeting, a majority of all TSC voting members. | [Technical Charter §3][technical-charter] |
+| License exceptions | TSC vote | Two-thirds of the entire TSC. | [Technical Charter §7.c][technical-charter] |
+| Charter amendments | TSC vote and LF Projects approval | Two-thirds of the entire TSC and approval by LF Projects. | [Technical Charter §8.a][technical-charter] |
+| Adding a Committer | Vote of existing Committers | A majority of existing Committers. | [Technical Charter §2.c.iii][technical-charter] |
+| Removing a Committer | Vote of the other existing Committers | A majority of the other existing Committers. | [Technical Charter §2.c.iii][technical-charter] |
+| Confirming the current Committer list or changing assignments during a review | Vote of existing Committers | A majority of existing Committers. | Project procedure: [Annual review of Committers](#annual-review-of-committers) |
 
 # Communication
 
