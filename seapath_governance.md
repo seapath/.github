@@ -52,7 +52,9 @@ The project committers will elect a lead (and optionally a co-lead) who will be 
 
 ## Technical Steering Committee
 
-The Technical Steering Committee (TSC) is composed of voting members elected by the active Committers as described in the project’s Technical Charter. The TSC is responsible for the technical direction of the project.
+The Technical Steering Committee (TSC) is responsible for the technical
+direction of the project. Active Committers elect its voting members under the
+[TSC voting membership procedure](CONTRIBUTING.md#tsc-voting-membership).
 
 ### Members
 SEAPATH TSC voting members are:
