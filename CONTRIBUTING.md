@@ -26,6 +26,8 @@ The following is a set of guidelines for contributing to the SEAPATH project. Th
   * [Technical Steering Committee](#technical-steering-committee)
   * [Contributors](#contributors)
 
+[TSC voting membership](#tsc-voting-membership)
+
 ## Code of Conduct
 
 This project applies the [LF Energy Code of Conduct](https://wiki.lfenergy.org/display/HOME/Code+of+Conduct). By participating, you are expected to uphold this code. Please report unacceptable behavior to the project's Technical Steering Committee [SEAPATH-TSC@lists.lfenergy.org](mailto:SEAPATH-TSC@lists.lfenergy.org).
@@ -149,3 +151,63 @@ A PR may be merged only when all of the following conditions are satisfied:
      `guest_efi`, `observer_efi`).
    - `build_debian_iso`: ShellCheck static analysis.
 3. **No unresolved blocking concerns** raised during the review.
+
+## TSC voting membership
+
+Under §2.b of the [SEAPATH Technical Charter], the project uses the
+following procedure to determine its TSC voting members. The current voting
+members are listed in the [governance guide](seapath_governance.md#members).
+
+### Eligibility and election
+
+Candidates must be active SEAPATH contributors and agree to take part in TSC
+meetings, votes, and roadmap discussions. Active contributors have made
+documented contributions in the past 12 months, such as code, reviews,
+documentation, testing, roadmap work, or contributions to project events.
+Candidates do not need to be Committers.
+
+Any TSC voting member may nominate a candidate on the public TSC mailing list.
+The nomination records the candidate's consent, contributions, and current
+organizational affiliation. The TSC invites all active Committers listed in
+[COMMITTERS.md](COMMITTERS.md) to vote, with one vote per person. Election
+requires approval by a majority of all active Committers. TSC votes are
+separate and follow §3 of the [SEAPATH Technical Charter].
+
+### Organizational diversity
+
+Voting seats belong to individuals. An organization and its affiliates under
+common control may hold no more than one-third of the filled voting seats,
+rounded down, with a minimum allowance of one seat. Check the cap against the
+roster that would result from an election before seating a candidate.
+Independent members with no organizational affiliation are counted individually.
+
+Members must disclose changes in affiliation. If a departure or affiliation
+change puts an organization over the cap, the TSC records the situation and
+plans how to restore compliance. Sitting members keep their voting rights while
+the TSC addresses it. An election may not create a new overage or add a seat
+for an organization already over the cap.
+
+### Annual review and departures
+
+At least annually, the TSC reviews participation, representation across
+organizations, and vacancies. The review can recommend outreach and nominations,
+or initiate an individual membership review. It does not renew or revoke seats.
+
+Members may resign by notifying the TSC. Missing three consecutive scheduled
+TSC meetings or three consecutive formal TSC votes without notifying the TSC
+triggers a participation review, not automatic removal. The TSC may also start
+a review if there is no documented participation in project work, events, or
+roadmap discussions in the past 12 months.
+
+Before proposing removal, the TSC notifies the member of the reason and gives
+them at least 14 calendar days to respond. If the review still recommends
+removal, the TSC organizes a separate vote. Removal requires approval by a
+majority of the active Committers eligible for that vote, excluding the member
+under review if they are also a Committer. Removal from the TSC does not change
+repository Committer status.
+
+Announce the voting deadline and eligible voters when a ballot opens. Record
+the vote totals and outcome in the TSC minutes. Update the public voting
+roster when a membership change takes effect.
+
+[SEAPATH Technical Charter]: https://github.com/lf-energy/foundation/blob/main/project_charters/seapath_charter.pdf
